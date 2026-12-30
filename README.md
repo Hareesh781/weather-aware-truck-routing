@@ -1,5 +1,7 @@
 # Weather-aware truck routing
 
+**Live app:** https://weather-aware-truck-routing-ebon.vercel.app
+
 A React and Django app that compares three truck routes and recommends the safest one, using the
 weather forecast for the time the truck reaches each point, the load weight and the travel time.
 
